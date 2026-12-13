@@ -17,7 +17,7 @@ Led by [Yue Zhao](https://viterbi-web.usc.edu/~yzhao010/) · Department of Compu
 
 ## Research
 
-FORTIS develops theory, methods, benchmarks, and open-source tools for auditable AI systems. The name comes from the Latin *fortis*, meaning "strong" or "resilient". Four directions organize the work:
+At FORTIS, we study the safety and trustworthiness of AI systems, with a particular focus on auditing AI agents and assessing their risks. Our work on anomaly detection (PyOD) and trustworthy language models (TrustLLM) asks how to spot unusual inputs and unreliable answers. We extend that question to the actions agents take. Four directions organize the work:
 
 - **Detection in data:** anomalies, outliers, and out-of-distribution inputs.
 - **Verification of output:** LLM evaluation, hallucination, and jailbreak detection.
