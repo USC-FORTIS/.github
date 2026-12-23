@@ -17,12 +17,11 @@ Led by [Yue Zhao](https://viterbi-web.usc.edu/~yzhao010/) · Department of Compu
 
 ## Research
 
-At FORTIS, we study the safety and trustworthiness of AI systems, with a particular focus on auditing AI agents and assessing their risks. Our work on anomaly detection (PyOD) and trustworthy language models (TrustLLM) asks how to spot unusual inputs and unreliable answers. We extend that question to the actions agents take. Four directions organize the work:
+We develop the **science of auditing** AI agents. In the [Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem), we study what evidence is sufficient to verify an agent’s actions and how changes to an agent affect the risks of deploying it.
 
-- **Detection in data:** anomalies, outliers, and out-of-distribution inputs.
-- **Verification of output:** LLM evaluation, hallucination, and jailbreak detection.
-- **Auditing of action:** AI agent security, tool-call and MCP security, and audit trails.
-- **Modeling of risk:** a developing direction on agent risk, loss, and deployment decisions.
+The [Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) brings together our work on finding outliers, selecting detectors when labels are scarce, and comparing methods across datasets.
+
+Our work in AI for Science asks when a model can help explain the patterns it reproduces in the natural and social sciences.
 
 ## Repositories
 
