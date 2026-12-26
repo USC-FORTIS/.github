@@ -19,9 +19,9 @@ Led by [Yue Zhao](https://viterbi-web.usc.edu/~yzhao010/) · Department of Compu
 
 We develop the **science of auditing** AI agents. In the [Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem), we study what evidence is sufficient to verify an agent’s actions and how changes to an agent affect the risks of deploying it.
 
-The [Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) brings together our work on finding outliers, selecting detectors when labels are scarce, and comparing methods across datasets.
+We study [the social development of AI agents](https://viterbi-web.usc.edu/~yzhao010/#social-development). How do people and agents change one another over time? Which habits follow an agent to a new team, and which stay with its original team?
 
-Our work in AI for Science asks when a model can help explain the patterns it reproduces in the natural and social sciences.
+The [Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) brings together our work on finding outliers, selecting detectors when labels are scarce, and comparing methods across datasets.
 
 ## Repositories
 
